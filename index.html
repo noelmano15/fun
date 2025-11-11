@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Noir Blackjack</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="table-glow"></div>
+    <main class="table">
+      <header class="hud">
+        <h1>Neon Noir Blackjack</h1>
+        <div class="stats">
+          <div>Bankroll: <span id="bankroll">1000</span> credits</div>
+          <div>Bet: <span id="bet">50</span> credits</div>
+          <div>Decks Remaining: <span id="decks">6</span></div>
+        </div>
+      </header>
+      <section class="dealer area">
+        <h2>Dealer</h2>
+        <div class="hand" id="dealer-hand"></div>
+        <div class="score" id="dealer-score"></div>
+      </section>
+      <section class="player area">
+        <h2>Player</h2>
+        <div class="hand" id="player-hand"></div>
+        <div class="score" id="player-score"></div>
+      </section>
+      <section class="controls">
+        <button data-action="deal">Deal</button>
+        <button data-action="hit" disabled>Hit</button>
+        <button data-action="stand" disabled>Stand</button>
+        <button data-action="double" disabled>Double</button>
+        <button data-action="reset">Reset</button>
+      </section>
+      <section class="messages" id="messages"></section>
+      <footer class="instructions">
+        <p>
+          Aim for 21 without going bust. Dealer stands on soft 17. Blackjack pays
+          3:2. Double available on first decision. Minimum bet 50 credits.
+        </p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
